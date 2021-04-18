@@ -8,3 +8,4 @@ Email general para envio de cosas del proyecto:
 
 Drive compartido:
 * https://drive.google.com/drive/u/0/folders/1HlAguFHnsIeywvD193zdzQQ7M-XLNmBK
+* https://drive.google.com/drive/folders/1HlAguFHnsIeywvD193zdzQQ7M-XLNmBK?usp=sharing

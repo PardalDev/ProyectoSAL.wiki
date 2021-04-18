@@ -1,4 +1,5 @@
 Nuestro personaje comienza en el pantano, no sabe quien es y le duele la nalga. Al parecer tiene un tatuaje o marca desvanecida.
 Parecen haber pasado horas en ese lugar frio y humedo. Es tarde, tiene hambre, siente ruidos extraños y esta en paños menores.
 
+Ubicacion inicial
 * ![](https://drive.google.com/file/d/1qqen8slHNzuESPXKHvuKgl2aYeD8V6I3/view?usp=sharing)
